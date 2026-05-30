@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# MediaPipe model task file (auto-downloaded at runtime)
+hand_landmarker.task
+
+# User screenshots and captures
+captures/
+
+# OS generated files
+.DS_Store
+Thumbs.db
